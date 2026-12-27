@@ -1,7 +1,31 @@
+## Dataset Selection and Preparation Plan
 
-## Dataset Selection Criteria
+### 1. Dataset Requirements
+We will look for a dataset that can help us study developer
+productivity, focus time, and cognitive load.
 
-- Look for data on task duration, interruptions, breaks, and task complexity.
-- Check for missing values and duplicate records before selecting a dataset.
-- Record the source and license. If we use simulated data, label it clearly.
-- Finalize the data dictionary after the team shares the dataset.
+Useful fields include:
+- Task duration and completion status
+- Task complexity
+- Number of interruptions
+- Break duration
+- Focus time
+
+### 2. Source Selection
+We will compare available datasets based on relevance,
+completeness, and usage license. We will record the source
+link before selecting a dataset.
+
+If no suitable public dataset is available, we will consider
+using simulated data and clearly label it as simulated.
+
+### 3. Data Quality Checks
+After receiving the dataset, we will:
+- Check for missing values and duplicate rows.
+- Verify column names, data types, and time units.
+- Check for invalid values, such as negative task duration.
+
+### 4. Next Steps
+- Finalize the dataset with the team.
+- Update the data dictionary to match the selected dataset.
+- Prepare the cleaned data for Python and SQL analysis.

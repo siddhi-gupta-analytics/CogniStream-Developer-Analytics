@@ -29,3 +29,10 @@ After receiving the dataset, we will:
 - Finalize the dataset with the team.
 - Update the data dictionary to match the selected dataset.
 - Prepare the cleaned data for Python and SQL analysis.
+
+## Dataset Follow-up and Team Coordination
+
+- Ask the dataset team to share the source link, available columns, and expected delivery date.
+- Once the dataset arrives, check whether it includes task duration, focus time, breaks, and interruptions.
+- If key fields are missing, discuss with the team whether to revise the analysis or use clearly labeled simulated data.
+- Update the data dictionary before starting data cleaning.

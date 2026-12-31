@@ -36,3 +36,13 @@ After receiving the dataset, we will:
 - Once the dataset arrives, check whether it includes task duration, focus time, breaks, and interruptions.
 - If key fields are missing, discuss with the team whether to revise the analysis or use clearly labeled simulated data.
 - Update the data dictionary before starting data cleaning.
+
+## Data Quality Checks Before Analysis
+
+Once the dataset is available, we will:
+
+- Check for missing values and duplicate records.
+- Verify the data types and time units.
+- Flag negative task durations or interruption counts.
+- Check whether focus time and break time fit within the total work time.
+- Record any cleaning decisions before starting the analysis.
